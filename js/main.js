@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Post all site forms directly to the Zapier Catch Hook.
   // Using mode:'no-cors' avoids CORS preflight while still delivering
   // the payload; we redirect to thank-you.html on completion.
-  const ZAPIER_HOOK = 'https://hooks.zapier.com/hooks/catch/24209228/43yogd0/';
+  const ZAPIER_HOOK = 'https://hooks.zapier.com/hooks/catch/24209228/CyL0qYIso9ZPE6sbb/';
 
   document.querySelectorAll('form').forEach(form => {
     if (!form.action || !form.action.includes('hooks.zapier.com')) return;
