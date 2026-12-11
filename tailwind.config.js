@@ -8,6 +8,7 @@ module.exports = {
     './*.html',
     './services/**/*.html',
     './neighborhoods/**/*.html',
+    './blog/**/*.html',
   ],
   theme: {
     extend: {
