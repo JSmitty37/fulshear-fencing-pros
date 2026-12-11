@@ -84,7 +84,21 @@ document.addEventListener('DOMContentLoaded', function () {
         body: body
       })
       .then(() => {
-        window.location.href = '/thank-you.html';
+        // One GA4 generate_lead per successful send, then go to the thank-you page.
+        // The typeof guard and the timeout keep a missing or slow gtag from blocking the redirect.
+        let done = false;
+        const go = () => { if (!done) { done = true; window.location.href = '/thank-you.html'; } };
+        if (typeof gtag === 'function') {
+          try {
+            gtag('event', 'generate_lead', {
+              form_id: form.getAttribute('data-form') || form.id || 'quote_form',
+              page_path: location.pathname,
+              transport_type: 'beacon',
+              event_callback: go
+            });
+          } catch (e) {}
+        }
+        setTimeout(go, 800);
       })
       .catch(() => {
         if (btn) { btn.textContent = 'Send Request — We\'ll Call You'; btn.disabled = false; }
