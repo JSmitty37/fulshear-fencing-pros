@@ -8,11 +8,37 @@ No server runtime — plain HTML/CSS/JS with a compiled Tailwind stylesheet.
 ## Tech stack
 - **HTML** (one file per page) + **`css/styles.css`** (custom components) + **`css/tailwind.css`** (compiled utilities)
 - **Tailwind CSS v3**, compiled to a static minified file (no CDN runtime)
-- **`js/main.js`** — header, mobile menu, FAQ accordion, scroll reveal, Zapier form posting
+- **`js/main.js`** — header, mobile menu, FAQ accordion, scroll reveal, form posting to the lead relay
 - Fonts: DM Serif Display + DM Sans (Google Fonts, `display=swap`)
-- Forms post to a **Zapier** Catch Hook; redirect to `thank-you.html`
+- Forms post to the **lead relay** (Cloudflare Worker in `lead-relay/`), which forwards to a Zapier Catch Hook; redirect to `thank-you.html`
 - Analytics: **GA4** `G-KZR5XV2TNH`, **Meta Pixel** `2507394463024855`
 - Phone (CallRail): **(832) 734-9878**
+
+## Lead relay (keeps the Zapier webhook out of the code)
+
+The quote forms no longer posts straight to Zapier. It posts to **`lead-relay/`**, a small
+Cloudflare Worker that holds the Zapier Catch Hook URL as a **secret** and forwards each lead.
+Anything a browser posts to is public, so the hook URL must never be in this repo or the site.
+
+The relay also:
+- drops bot posts that fill the hidden `company_website` honeypot field,
+- only accepts posts from this site's own domain (`ALLOWED_ORIGINS`),
+- rejects posts with no phone or email,
+- forwards the same field names as before, so the Zap mapping doesn't change.
+
+**Setup (once):**
+1. Cloudflare dashboard → Workers & Pages → Create → Worker. Name it as in
+   `lead-relay/wrangler.toml`, paste in `lead-relay/worker.js`, deploy.
+   (Or from `lead-relay/`: `npx wrangler deploy`.)
+2. Worker → Settings → Variables and Secrets:
+   - add **Secret** `ZAPIER_HOOK_URL` = the Zapier Catch Hook URL,
+   - add **Text** variables `ALLOWED_ORIGINS` (and `THANK_YOU_URL` if set) from `wrangler.toml`.
+3. Replace `REPLACE-ME` everywhere in this repo with the worker's workers.dev subdomain, so the
+   site posts to the deployed worker URL. That URL is not a secret.
+
+**Secret scanning:** `.github/workflows/secret-scan.yml` runs gitleaks (rules in
+`.gitleaks.toml`, including Zapier hook URLs) on every push and pull request. Optional local
+check before each commit: `pip install pre-commit && pre-commit install`.
 
 ## Local development
 ```bash

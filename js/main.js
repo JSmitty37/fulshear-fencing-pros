@@ -60,30 +60,36 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
   /* ---------- FORM HANDLING ---------- */
-  // Post all site forms directly to the Zapier Catch Hook.
-  // Using mode:'no-cors' avoids CORS preflight while still delivering
-  // the payload; we redirect to thank-you.html on completion.
-  const ZAPIER_HOOK = 'https://hooks.zapier.com/hooks/catch/24209228/CyL0qYIso9ZPE6sbb/';
+  // Quote forms post to our lead relay (a small Cloudflare Worker, code in
+  // lead-relay/). The relay holds the Zapier Catch Hook URL as a secret and
+  // forwards each lead, so that URL never appears in this public repo or site.
+  // When the worker is deployed, set this to its URL, and the same URL in
+  // every <form action="..."> (search the repo for REPLACE-ME).
+  const LEAD_RELAY_URL = 'https://fulshear-lead-relay.REPLACE-ME.workers.dev/';
+  const relayOrigin = new URL(LEAD_RELAY_URL).origin;
 
   document.querySelectorAll('form').forEach(form => {
-    if (!form.action || !form.action.includes('hooks.zapier.com')) return;
+    let actionOrigin = '';
+    try { actionOrigin = new URL(form.action).origin; } catch (e) {}
+    if (actionOrigin !== relayOrigin) return;
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
       const btn = form.querySelector('button[type="submit"]');
+      const btnLabel = btn ? btn.textContent : '';
       if (btn) { btn.textContent = 'Sending…'; btn.disabled = true; }
 
       // Build URL-encoded body from all named form fields
       const body = new URLSearchParams(new FormData(form)).toString();
 
-      fetch(ZAPIER_HOOK, {
+      fetch(LEAD_RELAY_URL, {
         method: 'POST',
-        mode: 'no-cors',   // avoids CORS preflight; response is opaque but data goes through
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
         body: body
       })
-      .then(() => {
+      .then(res => {
+        if (!res.ok) throw new Error('Lead relay returned ' + res.status);
         // One GA4 generate_lead per successful send, then go to the thank-you page.
         // The typeof guard and the timeout keep a missing or slow gtag from blocking the redirect.
         let done = false;
@@ -101,7 +107,7 @@ document.addEventListener('DOMContentLoaded', function () {
         setTimeout(go, 800);
       })
       .catch(() => {
-        if (btn) { btn.textContent = 'Send Request — We\'ll Call You'; btn.disabled = false; }
+        if (btn) { btn.textContent = btnLabel || 'Send Request — We\'ll Call You'; btn.disabled = false; }
         alert('Something went wrong. Please call us at (832) 734-9878 or try again.');
       });
     });
