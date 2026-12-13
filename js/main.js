@@ -63,9 +63,8 @@ document.addEventListener('DOMContentLoaded', function () {
   // Quote forms post to our lead relay (a small Cloudflare Worker, code in
   // lead-relay/). The relay holds the Zapier Catch Hook URL as a secret and
   // forwards each lead, so that URL never appears in this public repo or site.
-  // When the worker is deployed, set this to its URL, and the same URL in
-  // every <form action="..."> (search the repo for REPLACE-ME).
-  const LEAD_RELAY_URL = 'https://fulshear-lead-relay.REPLACE-ME.workers.dev/';
+  // If the worker URL changes, update it here and in every <form action="...">.
+  const LEAD_RELAY_URL = 'https://fulshear-lead-relay.jacksonrsmith.workers.dev/';
   const relayOrigin = new URL(LEAD_RELAY_URL).origin;
 
   document.querySelectorAll('form').forEach(form => {
