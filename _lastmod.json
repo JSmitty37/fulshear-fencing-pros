@@ -1,103 +1,103 @@
 {
  "about.html": {
-  "date": "2026-12-14",
-  "sha256": "42ee0b384dd81e218a827da70513ce174bd3548d50e87b678ce10d452fa60aca"
+  "date": "2026-12-19",
+  "sha256": "e3882326536cc1f90a7eaf2aaf03fe9f9cf1870ebbf60b6bc1c14322f663b59e"
  },
  "blog/call-811-before-fence-texas.html": {
-  "date": "2026-12-14",
-  "sha256": "1ba8fcbc4924d48fbfbeb8fcbd89923e127926cc2e73407c6512a5d60d4deda4"
+  "date": "2026-12-19",
+  "sha256": "1a085ea7c04b97d4e8eb182636ec8e8554454e38557c8e2a07c06eb0f9f60242"
  },
  "blog/cedar-vs-pine-fence-humidity.html": {
-  "date": "2026-12-14",
-  "sha256": "0e1b8e4bc2213bc16af65d0f1b610eec42aa6b0f11ad328b3cfeb1110c9adde3"
+  "date": "2026-12-19",
+  "sha256": "dc6577b6d9d923967027571c178ae04b5099bcd33f2d7dd25050e6e742411aa5"
  },
  "blog/clay-soil-fence-posts-fort-bend.html": {
-  "date": "2026-12-14",
-  "sha256": "88d0b9b8e464afe8c8edf77bb08a367327d4eae5c1d85ed836b2d14f3e11078b"
+  "date": "2026-12-19",
+  "sha256": "ccd12cfc2c9d06b081cd415b004aef69deb60d2e4d01e44a7a289b973e36acef"
  },
  "blog/fence-height-rules-fulshear-tx.html": {
-  "date": "2026-12-14",
-  "sha256": "164e56de2bffa28faa37d7d9a2caf05eee65b72fdd75d7fecf983cadaa0cf4bb"
+  "date": "2026-12-19",
+  "sha256": "3ff71da5627d2a2350bdd81d710cc7f105e18b0b2178e79348bbb9e5c58cb743"
  },
  "blog/hoa-fence-rules-texas-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "930c2d689ce7c82aaae3c1117b02e09a8952c31568ff59204c92b13f6e6360b2"
+  "date": "2026-12-19",
+  "sha256": "fbb2921a5378487efb29eb8ccd42a5eb89a2256e0b6bb47e37bea5e09d94ff52"
  },
  "blog/index.html": {
-  "date": "2026-12-14",
-  "sha256": "dc9e10883977fb1d3c9361831c1222f7509d86d162002c2e850e552a7249bc6b"
+  "date": "2026-12-19",
+  "sha256": "76671994eb49ded15329c9e1c358cbf7a59f507d2950e0e820ed3427b15b981f"
  },
  "blog/pool-fence-rules-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "225266efb69601278f096dda0a082e4cea7a6ba3740ca0d6bb68afb843c5aa70"
+  "date": "2026-12-19",
+  "sha256": "4ef8792c42c012b42058f1b8db95c8014f4cc24deddb847f63e618692d9bf7f7"
  },
  "blog/storm-damaged-fence-insurance-texas.html": {
-  "date": "2026-12-14",
-  "sha256": "efe70c9366901bfd88096bffc1174609e016cb3e11d3b4dee36ac7149f2bf0ae"
+  "date": "2026-12-19",
+  "sha256": "285a4f9466a1c3d339991ed3c45d90b57c647c83abb8e85b197848abf31af4ba"
  },
  "contact.html": {
-  "date": "2026-12-14",
-  "sha256": "43116bea8d5272d3b55210131c6d1460c8dfcfab34289756653417ea774725e1"
+  "date": "2026-12-19",
+  "sha256": "f76077cc5307045fd177b2dc086fb24278a90954257ba3ef1d7af578b0ec7156"
  },
  "index.html": {
-  "date": "2026-12-14",
-  "sha256": "8c5b58a35c2fa715a4b3e0b6c94a9e2f4eff6d9115dae3a1a941668031095c5e"
+  "date": "2026-12-19",
+  "sha256": "e849a202fa9605c62818bfbe2196c1d9e2539fbbb18b395e7613197bf7df5d60"
  },
  "neighborhoods/cinco-ranch.html": {
-  "date": "2026-12-14",
-  "sha256": "ff42dcf32cf95d8e10a6aa801e1c042e83160ac6176a8989878203a169343291"
+  "date": "2026-12-19",
+  "sha256": "6f9986f767c453c3e93e1480e20b16d4a37c87e6101278695e8dd72690356f76"
  },
  "neighborhoods/cross-creek-ranch.html": {
-  "date": "2026-12-15",
-  "sha256": "d2d79378eafa69f809709fa5e26684feeabc731427b11bbd7450d951c3405491"
+  "date": "2026-12-19",
+  "sha256": "7d8d24e7b28143ba39459cc0146df648bc934b5f3f80c95d827b0790a57369c8"
  },
  "neighborhoods/fulbrook.html": {
-  "date": "2026-12-15",
-  "sha256": "d6a5e7f4c6b476b0e61c9adbe4897c0d2752f2a2ef0b66a0422bdc2e3cc4b083"
+  "date": "2026-12-19",
+  "sha256": "a88202cb66c1299b1467d5f999625cb3eeada719037bc108387963e0edd43b06"
  },
  "neighborhoods/weston-lakes.html": {
-  "date": "2026-12-14",
-  "sha256": "e15ba65773aac200a1376a227d908047cafd4d73268e10c8611fd08b80ae37ef"
+  "date": "2026-12-19",
+  "sha256": "849497d590f6ca5840bd3b4c90af4baab6ea0e8f44baa46b474b58d83fc12aec"
  },
  "portfolio.html": {
-  "date": "2026-12-14",
-  "sha256": "b09033e3bd844821c34fc74144350c3fb0a7fa6c42bc013ce4e9ea33cc299f90"
+  "date": "2026-12-19",
+  "sha256": "f35009d3de00ed4621edeb560afec64a08fbe6621f6511d462782221bf3449b7"
  },
  "privacy-policy.html": {
   "date": "2026-12-10",
   "sha256": "e47a614d37331b5bdc75bf0179e2ff187c5cffef3defeae888638b5e53ef6d04"
  },
  "service-area.html": {
-  "date": "2026-12-14",
-  "sha256": "d1591e06a0cd14389ba0893287b41bce08ac0c0fe719dde7b00f39a021ff3372"
+  "date": "2026-12-19",
+  "sha256": "e440e149e98bd2b9be262d7079aaf64ad2cd20240d254932cc28774b0135a7b9"
  },
  "services/cedar-fence-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "7377425448bde1851e36f3b498bca69f609300af17089a1cfb74b6b99b2a34fc"
+  "date": "2026-12-19",
+  "sha256": "f7012e9b22e9dd8ac72fee495c8f0624a1c77e780a81a7323d6bac8c7a61d300"
  },
  "services/chain-link-fence-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "0e58b282e22f9cf157ec1e2b65367f30d2cf904b298530441b627c579f66d38d"
+  "date": "2026-12-19",
+  "sha256": "57b7bb64a787965e2236b326848f0308a16c17ddfa08ef1a6b4aaf5c5fa3383c"
  },
  "services/emergency-fence-repair-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "220b1831a1734c260e7c22eb296522bb130a2ea49545ad4c088d53f526d9691f"
+  "date": "2026-12-19",
+  "sha256": "1dc1fdab4c2fdb04575bbe9c6800b2bf20a54ee01ddf8a6ef337b8f0573b99f6"
  },
  "services/fence-repair-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "6464ad367f5e70c9cc3ddf2dbba6195641faa3405b9d27e9b791f927390ed119"
+  "date": "2026-12-19",
+  "sha256": "be0c808670cb57a08bb7091c61f8b67c9fe07f1190601a86cc8b83d55f7dbd15"
  },
  "services/gate-installation-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "780c3c30374771b47d658a85ce53bb16feff21b1330be052782ef77e94da57b3"
+  "date": "2026-12-19",
+  "sha256": "77b8386ea75a839b27783adab23855ee2a057dc8b5db5efbfcfd8d9534539a59"
  },
  "services/privacy-fence-installation-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "4b0f3db25d1f64f79e497a30f50b32b5c07bedc9790c81e561da9ab59394d82d"
+  "date": "2026-12-19",
+  "sha256": "2f259386dfd0d28c48c2462abc4681117797aeb16d937145a735c150ff9ab024"
  },
  "services/wood-fence-installation-fulshear.html": {
-  "date": "2026-12-14",
-  "sha256": "082a9dfd14803966fdfb6d956fb2a728606214bc018dbf3b131f50cb35994976"
+  "date": "2026-12-19",
+  "sha256": "ce01a8f2d5a6a1260bf45e73eb57ee6410c4781076a1903176a79db437a14b41"
  },
  "terms.html": {
   "date": "2026-12-10",
