@@ -67,7 +67,7 @@ Owner: Jackson
 - Clone the sandyroofingpros.com architecture
 - Swap niche content: roofing → fencing
 - Swap location: Salt Lake County → Collin County / McKinney
-- Set up: CallRail TX number, Formspree form, GitHub Pages hosting, Meta Pixel
+- Set up: Formspree form, GitHub Pages hosting, Meta Pixel
 - Fence-specific page sections: Privacy Fence, Wood Fence, Vinyl Fence, Iron Fence, Pool Fence, Free Estimate
 
 ### Step 4: Build BO (Business Owner) List
@@ -174,7 +174,6 @@ Owner: Noah
 | Item | Monthly Cost |
 |---|---|
 | Meta Ad Spend | $450–$900 |
-| CallRail | $45 |
 | Stripe Processing | ~$22–$29 |
 | Hosting (GitHub Pages) | $0 |
 | Domain | ~$1 (annual $12) |
@@ -199,7 +198,7 @@ Owner: Noah
 | CEO / Strategy / Ads | Jackson | Market selection, ad management, lead routing, finances, site build |
 | Outreach / Sales / Closes | Noah | BO list building, cold calls, free trial management, retainer closes |
 
-**Note: Sarah is no longer with the business. All technical build (website clone, pixel, CallRail, Make.com) now falls to Jackson or is contracted out.**
+**Note: Sarah is no longer with the business. All technical build (website clone, pixel, Make.com) now falls to Jackson or is contracted out.**
 
 ---
 
@@ -222,7 +221,6 @@ Facebook is the primary vehicle, but consider stacking these over time:
 - [ ] Domain purchased (mckinneyfencepros.com or similar)
 - [ ] GitHub repo created + site cloned from sandyroofingpros.com
 - [ ] Site content swapped to fencing niche (McKinney, TX)
-- [ ] CallRail TX local number set up + recording on
 - [ ] Formspree form active on site
 - [ ] Meta Pixel installed on site
 - [ ] Make.com scenario cloned from SLC Roofing → updated for fencing form fields

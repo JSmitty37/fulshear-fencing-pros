@@ -26,7 +26,6 @@
 
 ### Jackson
 - [ ] Finish all content swap on the site (zero roofing references remaining)
-- [ ] Set up CallRail: get a 972 or 214 area code TX number, enable recording
 - [ ] Install Meta Pixel on site (via GitHub Pages `<head>` tag)
 - [ ] Set up Formspree form — fields: Name, Phone, Address, Fence Type, Message
 - [ ] Test form submission manually — confirm data captures correctly
@@ -85,7 +84,7 @@
   - How much has been spent?
   - Any leads yet? (unlikely this fast, but check)
   - Are both campaigns in "Learning" phase? That's expected and fine
-- [ ] Week 1 P&L entry: ad spend, domain cost, CallRail cost vs $0 revenue (normal)
+- [ ] Week 1 P&L entry: ad spend, domain cost vs $0 revenue (normal)
 - [ ] Screenshot Meta dashboard → save to this folder
 - [ ] Send Noah a quick summary: "Ads are live. Here's what we're seeing."
 
