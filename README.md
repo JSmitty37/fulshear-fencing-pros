@@ -12,7 +12,7 @@ No server runtime — plain HTML/CSS/JS with a compiled Tailwind stylesheet.
 - Fonts: DM Serif Display + DM Sans (Google Fonts, `display=swap`)
 - Forms post to the **lead relay** (Cloudflare Worker in `lead-relay/`), which forwards to a Zapier Catch Hook; redirect to `thank-you.html`
 - Analytics: **GA4** `G-KZR5XV2TNH`, **Meta Pixel** `2507394463024855`
-- Phone (CallRail): **(832) 734-9878**
+- Phone: none. The site is form-only; the quote form is the only contact.
 
 ## Lead relay (keeps the Zapier webhook out of the code)
 
@@ -82,10 +82,8 @@ See **AUDIT.md** (findings) and **PHOTO-MAPPING.md** (photos). Summary:
 - [ ] **Google Search Console** — verify the property, submit `sitemap.xml`, run the robots.txt tester (robots already allows all crawlers).
 - [ ] **GA4** — confirm `G-KZR5XV2TNH` is the correct property and receiving events.
 - [ ] **Meta Pixel** — confirm `2507394463024855` fires (PageView site-wide, Lead on `thank-you.html`).
-- [ ] **Google Business Profile** — create/claim, match NAP exactly: *Fulshear Fencing Pros · Fulshear, TX 77441 · (832) 734-9878*. Add the GBP review link to the homepage testimonials section once live.
 - [ ] **Real reviews** — replace the neutral "review pending" placeholders with real Google reviews; only then consider adding `aggregateRating` schema (must reflect real reviews).
 - [ ] **Branded OG image** — optional 1200×630 card (currently OG uses a project photo).
-- [ ] **CallRail** — confirm dynamic number insertion if used.
 
 ## Notes
 - **Do not edit this repo from inside OneDrive** — it corrupts files on sync. This repo lives at `C:\Users\jacks\dev\fulshear-fencing-pros`.
