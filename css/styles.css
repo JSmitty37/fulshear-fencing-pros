@@ -442,21 +442,6 @@ picture { display: contents; }
   body { padding-bottom: 70px; }
 }
 
-#mobile-sticky-cta .sticky-call-btn {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background: #fff;
-  color: #1B3A2D;
-  font-weight: 700;
-  font-size: 0.95rem;
-  padding: 0.75rem;
-  border-radius: 8px;
-  text-decoration: none;
-}
-
 #mobile-sticky-cta .sticky-quote-btn {
   flex: 1;
   display: flex;
