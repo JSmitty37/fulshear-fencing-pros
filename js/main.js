@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', function () {
       })
       .catch(() => {
         if (btn) { btn.textContent = btnLabel || 'Send Request — We\'ll Call You'; btn.disabled = false; }
-        alert('Something went wrong. Please call us at (832) 734-9878 or try again.');
+        alert('Something went wrong. Please check your details and try again.');
       });
     });
   });
