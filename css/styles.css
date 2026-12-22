@@ -2,7 +2,7 @@
    Fulshear Fencing Pros — Custom Styles
    Font: DM Serif Display (headings) + DM Sans (body)
    Primary: #1B3A2D (forest green)
-   Accent: #C85A1A (burnt orange — CTA)
+   Accent: #AE4B13 (burnt orange — CTA)
    Secondary: #8B6914 (cedar gold)
    ============================================================ */
 
@@ -178,7 +178,7 @@ picture { display: contents; }
   box-shadow: 0 0 0 3px rgba(27, 58, 45, 0.12);
 }
 
-.form-input::placeholder { color: #999; }
+.form-input::placeholder { color: #6B7280; }
 
 .form-select {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
@@ -194,7 +194,7 @@ picture { display: contents; }
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  background-color: #C85A1A;
+  background-color: #AE4B13;
   color: #fff;
   font-family: 'DM Sans', sans-serif;
   font-weight: 700;
@@ -208,7 +208,7 @@ picture { display: contents; }
   letter-spacing: 0.01em;
   line-height: 1;
 }
-.btn-primary:hover { background-color: #A34515; transform: translateY(-1px); }
+.btn-primary:hover { background-color: #8A3A11; transform: translateY(-1px); }
 .btn-primary:active { transform: translateY(0); }
 
 .btn-ghost {
@@ -285,7 +285,7 @@ picture { display: contents; }
   font-family: 'DM Serif Display', serif;
   font-size: 5rem;
   line-height: 1;
-  color: #C85A1A;
+  color: #AE4B13;
   opacity: 0.15;
   position: absolute;
   top: 0.5rem;
@@ -302,7 +302,7 @@ picture { display: contents; }
   cursor: pointer;
   transition: background 0.2s, transform 0.2s;
 }
-.dot-btn.active { background: #C85A1A; transform: scale(1.3); }
+.dot-btn.active { background: #AE4B13; transform: scale(1.3); }
 
 /* ---------- FAQ ACCORDION ---------- */
 .faq-item { border-bottom: 1px solid #E8E4DC; }
@@ -364,7 +364,7 @@ picture { display: contents; }
 .stat-number {
   font-family: 'DM Serif Display', serif;
   font-size: 2.75rem;
-  color: #C85A1A;
+  color: #AE4B13;
   line-height: 1;
 }
 .stat-label {
@@ -379,7 +379,7 @@ picture { display: contents; }
 /* ---------- PROCESS STEPS ---------- */
 .process-step-number {
   width: 52px; height: 52px;
-  background: #C85A1A;
+  background: #AE4B13;
   color: #fff;
   border-radius: 50%;
   display: flex;
@@ -399,7 +399,7 @@ picture { display: contents; }
     display: block;
     flex: 1;
     height: 2px;
-    background: linear-gradient(to right, #C85A1A, #E8E4DC);
+    background: linear-gradient(to right, #AE4B13, #E8E4DC);
     margin-top: -1.5rem;
     position: relative;
     top: 26px;
@@ -448,7 +448,7 @@ picture { display: contents; }
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  background: #C85A1A;
+  background: #AE4B13;
   color: #fff;
   font-weight: 700;
   font-size: 0.95rem;
@@ -491,9 +491,12 @@ picture { display: contents; }
   color: rgba(255,255,255,0.7);
   margin-bottom: 1.5rem;
 }
-.breadcrumb a { color: rgba(255,255,255,0.7); text-decoration: none; }
+.breadcrumb a { color: rgba(255,255,255,0.85); text-decoration: none; }
 .breadcrumb a:hover { color: #fff; }
-.breadcrumb span { color: rgba(255,255,255,0.5); }
+/* Breadcrumbs on light pages (privacy, terms) */
+.breadcrumb a.text-forest { color: #1B3A2D; }
+.breadcrumb span.text-gray-500, .breadcrumb span.text-gray-600 { color: #4B5563; }
+.breadcrumb span { color: rgba(255,255,255,0.8); }
 
 /* ---------- PAGE HERO (inner pages) ---------- */
 .page-hero {
@@ -531,7 +534,7 @@ picture { display: contents; }
   border-color: #1B3A2D;
   background: #F0EDE6;
 }
-.related-link svg { color: #C85A1A; flex-shrink: 0; }
+.related-link svg { color: #AE4B13; flex-shrink: 0; }
 
 /* ---------- REVIEW BADGE ---------- */
 .review-badge {
@@ -554,9 +557,13 @@ picture { display: contents; }
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #C85A1A;
+  color: #AE4B13;
   margin-bottom: 0.75rem;
 }
+/* Orange text on dark green needs the light tint to reach 4.5:1 */
+.bg-forest .section-label { color: #F2A172; }
+.quote-consent a { text-decoration: underline; }
+.quote-consent a:hover { color: #1B3A2D; }
 
 /* ---------- COMPARISON TABLE ---------- */
 .compare-table { width: 100%; border-collapse: collapse; }
