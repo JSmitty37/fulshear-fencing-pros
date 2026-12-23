@@ -65,7 +65,7 @@
  },
  "privacy-policy.html": {
   "date": "2026-12-22",
-  "sha256": "ab2327a460d677ec4d3d6a2ad6d11eb053f82a0ad47d30cf83dc9b42568ed9dd"
+  "sha256": "6b7cef964df28cbcb53519b3088f0b323a6927ed6fd26dafc689429745ad92ae"
  },
  "service-area.html": {
   "date": "2026-12-22",
@@ -101,6 +101,6 @@
  },
  "terms.html": {
   "date": "2026-12-22",
-  "sha256": "d2f09f1d134f65ef44225c777cf9566252809926601b853379d7e5d9bb31af8d"
+  "sha256": "571b71cbd6842ce945f7772d629d0041248f7d50af3aad45d60069b02b4f6672"
  }
 }
